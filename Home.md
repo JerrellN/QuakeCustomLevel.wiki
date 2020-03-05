@@ -1,1 +1,1 @@
-Welcome to the QuakeCustomLevel wiki!
+<h1>Welcome to the QuakeCustomLevel wiki!</h1>
