@@ -2,7 +2,7 @@
 <h2>02/27/20</h2>
 <p>The first thing that came to mind when I thought of what type of FPS map to make was the first FPS game I played, Halo 3, and how much fun I had playing it. So I'm going to base the idea for my map around the Halo map I remember enjoying the most, but I don't remember the name. It was circular with an arena in the center of the surrounding area. I remember it also having a few small elements of verticality.</p>
 <h2>03/04/2020</h2>
-<p>I looked up the name of the map I remembered finally, its name is Guardian. I was right about the base structure of it, having looked at it. I'm going to take it, and simplify it some making it a box with a few rooms at it corner, and two layers of an arena in the center of the surrounding hallways. The hallways will be in between the two layers. I chose to name the map Mystic<br></p>
+<p>I looked up the name of the map I remembered finally, its name is Guardian. I was right about the base structure of it, having looked at it. I'm going to take it, and simplify it some making it a box with a few rooms at its corners, and two layers of an arena in the center of the surrounding hallways. The hallways will be in between the two layers. I chose to name the map Mystic<br></p>
 <img src="https://github.com/JerrellN/QuakeCustomLevel/blob/master/images/GuardianHalo3.jpg">
 <h2>03/09/2020</h2>
 <p>
