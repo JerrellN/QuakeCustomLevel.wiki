@@ -17,5 +17,5 @@ After preforming some play tests, feedback was universal.
 <br>
 <img src="https://github.com/JerrellN/QuakeCustomLevel/blob/master/images/Screenshot%20(144).png">
 <p>
-The spawn points I put down needed to be redone. So I increased the scale of the map and spread spawn points to more locations to ensure the map didn't feel as small.
+The spawn points I put down needed to be redone. So I increased the scale of the map and spread spawn points to more locations to ensure the map didn't feel as small, and to give a bit more time between fights to give players a chance to get a feel for the map.
 </p>
