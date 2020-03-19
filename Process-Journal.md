@@ -10,3 +10,12 @@ So upon working on the map in the original layout style that I had intended
 <br></p>
 <img src="https://github.com/JerrellN/QuakeCustomLevel/blob/master/images/20200304_225750.jpg">
 <p>I realized that the map was extremely open, So I implemented a few extra walls into the design in order to create more coverage in the small map, along with extra pillars to make the cover present feel more diegetic. I also decided to add some less overpowered weapons into the map, instead of weapons that have large areas of effect. I picked a few weaopns that are good for cqc, visible <a href="https://github.com/JerrellN/QuakeCustomLevel/wiki/2D-Top-Down-Map">here</a></p>
+<h2>03/18/2020</h2>
+<p>
+After preforming some play tests, feedback was universal.
+</p>
+<br>
+<img src="https://github.com/JerrellN/QuakeCustomLevel/blob/master/images/Screenshot%20(144).png">
+<p>
+The spawn points I put down needed to be redone. So I increased the scale of the map and spread spawn points to more locations to ensure the map didn't feel as small.
+</p>
