@@ -19,3 +19,7 @@ After preforming some play tests, feedback was universal.
 <p>
 The spawn points I put down needed to be redone. So I increased the scale of the map and spread spawn points to more locations to ensure the map didn't feel as small, and to give a bit more time between fights to give players a chance to get a feel for the map.
 </p>
+<h2>04/14/2020</h2>
+<p>
+With more playtesting, I decided to increase the scale further. I finally textured the map, and add additional drops, one healthpack in the halls between the corner rooms on two opposide sides, and ammo. Then health drops next to the stairs on the top floor.
+</p>
