@@ -23,3 +23,11 @@ The spawn points I put down needed to be redone. So I increased the scale of the
 <p>
 With more playtesting, I decided to increase the scale further. I finally textured the map, and add additional drops, one healthpack in the halls between the corner rooms on two opposide sides, and ammo. Then health drops next to the stairs on the top floor.
 </p>
+<br>
+<img src="https://github.com/JerrellN/QuakeCustomLevel/blob/master/images/Screenshot%20(146).png">
+<br>
+<img src="https://github.com/JerrellN/QuakeCustomLevel/blob/master/images/Screenshot%20(148).png">
+<br>
+<img src="https://github.com/JerrellN/QuakeCustomLevel/blob/master/images/Screenshot%20(149).png">
+<br>
+<img src="https://github.com/JerrellN/QuakeCustomLevel/blob/master/images/Screenshot%20(150).png">
