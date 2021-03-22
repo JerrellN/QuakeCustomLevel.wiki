@@ -12,16 +12,16 @@ So upon working on the map in the original layout style that I had intended
 <p>I realized that the map was extremely open, So I implemented a few extra walls into the design in order to create more coverage in the small map, along with extra pillars to make the cover present feel more diegetic. I also decided to add some less overpowered weapons into the map, instead of weapons that have large areas of effect. I picked a few weaopns that are good for cqc, visible <a href="https://github.com/JerrellN/QuakeCustomLevel/wiki/2D-Top-Down-Map">here</a></p>
 <h2>03/18/2020</h2>
 <p>
-After preforming some play tests, feedback was universal.
+After preforming some play tests, feedback from the given survey was universal.
 </p>
 <br>
 <img src="https://github.com/JerrellN/QuakeCustomLevel/blob/master/images/Screenshot%20(144).png">
 <p>
-The spawn points I put down needed to be redone. So I increased the scale of the map and spread spawn points to more locations to ensure the map didn't feel as small, and to give a bit more time between fights to give players a chance to get a feel for the map.
+The spawn points I put down needed to be redone. So I increased the scale of the map and spread spawn points to more locations to ensure the map didn't feel as small, and to give a bit more time between fights to give players a chance to get a feel for the map. The average engagement on the map began as soon as you'd spawn initially, I increased the scale so much so that fights didn't tend to happen for on average 3 seconds after spawning.
 </p>
 <h2>04/14/2020</h2>
 <p>
-With more playtesting, I decided to increase the scale further. I finally textured the map, and add additional drops, one healthpack in the halls between the corner rooms on two opposide sides, and ammo. Then health drops next to the stairs on the top floor.
+With more playtesting, I decided to increase the scale further, increasing the time for the first fight post spawn to 5-6 seconds. I finally textured the map, and added additional drops, one healthpack in the halls between the corner rooms on two opposite sides to allow for longer lives, and ammo. Then health drops next to the stairs on the top floor. The health an ammo additions made it so people didn't die as quickly, and usually doubled to tripled the amount of time they were alive for.
 </p>
 <br>
 <img src="https://github.com/JerrellN/QuakeCustomLevel/blob/master/images/Screenshot%20(146).png">
